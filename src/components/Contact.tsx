@@ -28,6 +28,7 @@ export function Contact() {
           <Github size="1rem" aria-hidden="true" /> GitHub <span className="sr-only">(opens in new tab)</span>
         </a>
       </div>
+      {!profile.resumeUrl && <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">My CV is available on request. Email me and I'll send it over.</p>}
       {profile.resumeUrl && (
         <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-600 dark:text-gray-400">
           <span>Prefer a CV?</span>
